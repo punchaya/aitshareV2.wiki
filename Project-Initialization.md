@@ -1,6 +1,6 @@
 Welcome to the aitshareV2 wiki!
 
-# Installation
+# Set Up
 
 1. Clone project
 > git clone https://github.com/punchaya/aitshareV2
